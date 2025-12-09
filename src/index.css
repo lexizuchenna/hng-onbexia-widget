@@ -1,0 +1,39 @@
+/* Unique wrapper to avoid conflict */
+#tour-widget-root {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 99999; /* Always on top */
+  pointer-events: none; /* Let clicks pass through the container */
+}
+
+.tour-card {
+  pointer-events: auto; /* Re-enable clicks for the card itself */
+  background: white;
+  width: 300px;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  font-family: sans-serif;
+  border: 1px solid #eee;
+}
+
+.tour-btn-primary {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.tour-btn-secondary {
+  background: #f3f4f6;
+  color: #374151;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
